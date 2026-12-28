@@ -1,0 +1,19 @@
+schema_version = 1
+id = "play-rmpc"
+name = "Воспроизвести в rmpc"
+description = "Добавить музыку из выделенных файлов и папок в очередь и включить первый добавленный трек"
+icon = "play"
+enabled = true
+menu = "top"
+
+[when]
+kinds = ["file", "folder"]
+min_items = 1
+
+[run]
+runtime = "python"
+entrypoint = "main.py"
+mode = "whole-selection"
+working_directory = "home"
+jobs_panel = "on-error"
+confirm = false

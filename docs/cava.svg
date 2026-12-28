@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="208" viewBox="0 0 1040 208" role="img" aria-label="Cava — Classic, Neon, Fire, Rain">
+  <defs>
+    <linearGradient id="neon" x2="0%" y1="100%" y2="0%"><stop stop-color="#24e8e4"/><stop offset=".5" stop-color="#829bff"/><stop offset="1" stop-color="#f56bdc"/></linearGradient>
+    <linearGradient id="fire" x2="0%" y1="0%" y2="100%"><stop stop-color="#fff384"/><stop offset=".5" stop-color="#ff3945"/><stop offset="1" stop-color="#fff384"/></linearGradient>
+    <linearGradient id="rain" x2="0%" y2="100%"><stop stop-color="#1d6b87"/><stop offset=".6" stop-color="#23d6ac"/><stop offset="1" stop-color="#c2ffb6"/></linearGradient>
+  </defs>
+  <rect width="1040" height="208" rx="16" fill="#141725"/>
+  <g transform="translate(26 0)" font-family="monospace">
+    <path fill="#658cff" d="M0 118h5v15H0ZM8 89h5v44H8ZM16 82h5v51H16ZM24 85h5v48H24ZM32 61h5v72H32ZM40 63h5v70H40ZM48 52h5v81H48ZM56 59h5v74H56ZM64 84h5v49H64ZM72 70h5v63H72ZM80 91h5v42H80ZM88 111h5v22H88ZM96 96h5v37H96ZM104 109h5v24H104ZM112 106h5v27H112ZM120 105h5v28H120ZM128 108h5v25H128ZM136 78h5v55H136ZM144 87h5v46H144ZM152 95h5v38H152ZM160 78h5v55H160ZM168 104h5v29H168ZM176 108h5v25H176ZM184 106h5v27H184ZM192 114h5v19H192ZM200 99h5v34H200Z"/>
+    <text x="0" y="178" font-size="21" font-weight="bold" fill="#e1e6ff">Classic</text>
+    <text x="208" y="177" text-anchor="end" font-size="15" fill="#b1bbd8">Space 1</text>
+  </g>
+  <path stroke="#31354c" d="M260 22v164"/>
+  <g transform="translate(286 0)" font-family="monospace">
+    <path fill="url(#neon)" d="M0 109h4v24H0ZM4 104h4v29H4ZM8 115h4v18H8ZM12 102h4v31H12ZM16 88h4v45H16ZM20 103h4v30H20ZM24 104h4v29H24ZM28 88h4v45H28ZM32 94h4v39H32ZM36 94h4v39H36ZM40 69h4v64H40ZM44 63h4v70H44ZM48 72h4v61H48ZM52 59h4v74H52ZM56 54h4v79H56ZM60 71h4v62H60ZM64 64h4v69H64ZM68 49h4v84H68ZM72 61h4v72H72ZM76 66h4v67H76ZM80 56h4v77H80ZM84 74h4v59H84ZM88 93h4v40H88ZM92 85h4v48H92ZM96 88h4v45H96ZM100 103h4v30H100ZM104 92h4v41H104ZM108 87h4v46H108ZM112 108h4v25H112ZM116 110h4v23H116ZM120 99h4v34H120ZM124 111h4v22H124ZM128 111h4v22H128ZM132 87h4v46H132ZM136 86h4v47H136ZM140 95h4v38H140ZM144 80h4v53H144ZM148 80h4v53H148ZM152 98h4v35H152ZM156 89h4v44H156ZM160 79h4v54H160ZM164 94h4v39H164ZM168 96h4v37H168ZM172 87h4v46H172ZM176 106h4v27H176ZM180 119h4v14H180ZM184 105h4v28H184ZM188 108h4v25H188ZM192 117h4v16H192ZM196 101h4v32H196ZM200 97h4v36H200ZM204 116h4v17H204Z"/>
+    <text x="0" y="178" font-size="21" font-weight="bold" fill="#e1e6ff">Neon</text>
+    <text x="208" y="177" text-anchor="end" font-size="15" fill="#b1bbd8">Space 2</text>
+  </g>
+  <path stroke="#31354c" d="M520 22v164"/>
+  <g transform="translate(546 0)" font-family="monospace">
+    <path fill="url(#fire)" d="M0 69h8v25H0ZM10 63h8v37H10ZM21 67h8v29H21ZM31 73h8v17H31ZM42 64h8v34H42ZM52 55h8v52H52ZM62 46h8v71H62ZM73 37h8v88H73ZM83 47h8v69H83ZM94 56h8v51H94ZM104 57h8v49H104ZM114 61h8v40H114ZM125 58h8v46H125ZM135 55h8v53H135ZM146 62h8v39H146ZM156 63h8v36H156ZM166 64h8v35H166ZM177 67h8v29H177ZM187 64h8v35H187ZM198 69h8v25H198Z"/>
+    <text x="0" y="178" font-size="21" font-weight="bold" fill="#e1e6ff">Fire</text>
+    <text x="208" y="177" text-anchor="end" font-size="15" fill="#b1bbd8">Space 3</text>
+  </g>
+  <path stroke="#31354c" d="M780 22v164"/>
+  <g transform="translate(806 0)" font-family="monospace">
+    <path fill="url(#rain)" d="M0 29h4v9H0ZM8 29h4v33H8ZM16 29h4v26H16ZM24 29h4v18H24ZM32 29h4v29H32ZM40 29h4v21H40ZM48 29h4v38H48ZM56 29h4v37H56ZM64 29h4v33H64ZM72 29h4v70H72ZM80 29h4v66H80ZM88 29h4v65H88ZM96 29h4v84H96ZM104 29h4v68H104ZM112 29h4v67H112ZM120 29h4v53H120ZM128 29h4v42H128ZM136 29h4v66H136ZM144 29h4v47H144ZM152 29h4v43H152ZM160 29h4v55H160ZM168 29h4v28H168ZM176 29h4v28H176ZM184 29h4v25H184ZM192 29h4v20H192ZM200 29h4v35H200Z"/>
+    <text x="0" y="178" font-size="21" font-weight="bold" fill="#e1e6ff">Rain</text>
+    <text x="208" y="177" text-anchor="end" font-size="15" fill="#b1bbd8">Space 4</text>
+  </g>
+</svg>
